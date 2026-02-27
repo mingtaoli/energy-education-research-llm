@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution / packaging
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Local configuration
+config.ini
+settings.json
+
+# Compiled files
+*.class
+*.o
+*.a
+*.dylib
+
+# Backup files
+*~
+.#*
+*.bak
+*.orig
+*.tmp
+
+# Large files
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.tar.gz
+
+# Outputs
+output/
+temp/
+tmp/

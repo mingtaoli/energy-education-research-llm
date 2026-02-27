@@ -28,6 +28,8 @@ else:
         'torch>=1.9.0',
         'magic-pdf>=0.5.0',
         'pymupdf>=1.21.0',
+        'python-docx>=0.8.11',
+        'python-pptx>=0.6.21',
     ]
 
 # 处理Windows特定依赖
