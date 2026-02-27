@@ -1,0 +1,53 @@
+[project]
+name = "energy-education-research-llm"
+version = "0.1.0"
+authors = [
+    {name = "AI4Energy 团队"},
+]
+description = "AI4Energy - 能源教育与研究大模型数据处理流水线"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "comtypes>=1.1.10; platform_system=='Windows'",
+    "sentence-transformers>=2.0.0",
+    "tqdm>=4.64.0",
+    "numpy>=1.21.0",
+    "torch>=1.9.0",
+    "magic-pdf>=0.5.0",
+    "pymupdf>=1.21.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=6.0",
+    "black>=22.0.0",
+    "flake8>=4.0.0",
+]
+all = [
+    "comtypes>=1.1.10; platform_system=='Windows'",
+    "sentence-transformers>=2.0.0",
+    "tqdm>=4.64.0",
+    "numpy>=1.21.0",
+    "torch>=1.9.0",
+    "magic-pdf>=0.5.0",
+    "pymupdf>=1.21.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ai4Energy/energy-education-research-llm"
+Repository = "https://github.com/Ai4Energy/energy-education-research-llm.git"
+Issues = "https://github.com/Ai4Energy/energy-education-research-llm/issues"
+
+[project.scripts]
+energy-llm-process = "energy_education_research_llm.cli:main"
